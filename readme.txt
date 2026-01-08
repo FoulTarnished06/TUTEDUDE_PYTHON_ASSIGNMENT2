@@ -1,5 +1,5 @@
-This is the first assignment for the tutedude python course by anubhav kumar .
+This is the second assignment for the tutedude python course by anubhav kumar .
 
-the first python file named python task 1 is a program to do basic calculation 
+The first python file named assignment 2 task1 python is a program to check whether a num is odd or even 
 
-the second python file is for personalised greeting name python task 2
+the second python file is to sum the numbers from 1-50 named assignment 2 task2 python
